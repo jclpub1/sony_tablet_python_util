@@ -1,3 +1,5 @@
+# jcl: imported on 6/22/26 from https://github.com/janten/dpt-rp1-py/ 
+
 # dpt-rp1-py
 Python script to manage electronic paper devices made by Sony (Digital Paper, DPT-RP1, DPT-CP1) or Fujitsu (Quaderno) without the Digital Paper App. This repository includes a Python library and a command line utility to manage documents on the reader. Tested on Windows, Linux, and macOS. Should also work for Sony's other digital paper readers.
 
